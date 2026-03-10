@@ -58,7 +58,3 @@ Letter Grade:   C
 ## Author
 
 Ayush Khadka
-
-## License
-
-MIT
